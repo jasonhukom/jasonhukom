@@ -1,3 +1,4 @@
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=jasonhukom&theme=0)](https://git-wrapped.com/profiles/jasonhukom)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/jasonhukom/jasonhukom/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake">
